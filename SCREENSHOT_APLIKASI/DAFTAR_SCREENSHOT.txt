@@ -1,0 +1,38 @@
+DAFTAR SCREENSHOT APLIKASI WEB
+Sewa Jas Tanjungpinang — Regresi Linear & Prediksi
+Folder: SCREENSHOT_APLIKASI
+
+1. 01_ringkasan.png
+   Halaman Ringkasan: 183 hari data, model M1, prediksi 5 transaksi,
+   RMSE testing 2,9029 dan akurasi 1-WAPE 56,2%.
+
+2. 02_eksplorasi.png
+   Halaman Eksplorasi: 7 grafik EDA interaktif, termasuk 3 tambahan revisi
+   (Barang Paling Sering Disewa, Transaksi per Bulan menurut Event,
+   Rata-rata Transaksi per Hari Minggu) dan filter event.
+
+3. 03_model_regresi.png
+   Halaman Model Regresi: persamaan OLS, koefisien tren, uji tren per event,
+   dan alasan pemilihan model.
+
+4. 04_grafik_m1_m4.png
+   Halaman Grafik: M1 (aktual vs prediksi), M2 (RMSE/MAE),
+   M3 (tren per event dengan tombol event), M4 (fokus testing + prediksi 01/10/2026).
+
+5. 05_prediksi.png
+   Halaman Prediksi: angka 5 transaksi untuk 01/10/2026,
+   panel "Cara angka 5 dihitung" (2,429172 + 0,01552991 x 184 = 5,286675),
+   rincian per event, dan catatan keterbatasan model.
+
+6. 06_profil_mitra.png
+   Halaman Profil Mitra: logo baru, alamat mitra, Admin Usaha Aliva Jesika,
+   periode data, dan ringkasan model.
+
+7. 07_evaluasi.png
+   Halaman Evaluasi: MSE/RMSE/MAE/R2/akurasi 1-WAPE, perbandingan model,
+   walk-forward testing, dan evaluasi per event.
+
+Catatan:
+- Semua screenshot diambil dari aplikasi web yang berjalan di http://localhost:5173.
+- Angka pada aplikasi dibaca langsung dari Excel REVISI V2 saat runtime.
+- Tidak ada menu Kalkulator; perhitungan ditampilkan sebagai panel di halaman Prediksi.
