@@ -431,14 +431,14 @@ export default function Exploration() {
         </div>
       </section>
 
-      {/* TAMBAHAN REVISI EDA — GRAFIK LAMA DIATAS TETAP DIPERTAHANKAN */}
+      {/* ANALISIS EDA LANJUTAN */}
       <section className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <div className="liquid-glass p-5 sm:p-6 space-y-4">
           <div className="flex items-center gap-2.5">
             <span className="w-2 h-2 rounded-full bg-accent-blue" />
             <div>
               <h2 className="text-sm font-extrabold text-text-primary">Transaksi per Bulan menurut Event</h2>
-              <p className="text-[9px] text-text-secondary mt-0.5">Tambahan revisi EDA · tumpukan per kategori</p>
+              <p className="text-[9px] text-text-secondary mt-0.5">Analisis EDA · tumpukan per kategori</p>
             </div>
           </div>
           <div className="h-64">
@@ -478,7 +478,7 @@ export default function Exploration() {
             <span className="w-2 h-2 rounded-full bg-violet-500" />
             <div>
               <h2 className="text-sm font-extrabold text-text-primary">Rata-rata Transaksi per Hari Minggu</h2>
-              <p className="text-[9px] text-text-secondary mt-0.5">Tambahan revisi EDA · rata-rata 183 hari</p>
+              <p className="text-[9px] text-text-secondary mt-0.5">Analisis EDA · rata-rata 183 hari</p>
             </div>
           </div>
           <div className="h-64">
@@ -525,7 +525,7 @@ export default function Exploration() {
         </div>
       </section>
 
-      {/* BARANG PALING SERING DISEWA — REVISI EDA BARU */}
+      {/* BARANG PALING SERING DISEWA */}
       <section className="liquid-glass p-5 sm:p-6 space-y-4">
         <div className="flex items-start justify-between gap-3">
           <div className="flex items-center gap-2.5">

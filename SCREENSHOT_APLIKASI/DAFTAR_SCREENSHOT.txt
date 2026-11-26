@@ -7,7 +7,7 @@ Folder: SCREENSHOT_APLIKASI
    RMSE testing 2,9029 dan akurasi 1-WAPE 56,2%.
 
 2. 02_eksplorasi.png
-   Halaman Eksplorasi: 7 grafik EDA interaktif, termasuk 3 tambahan revisi
+   Halaman Eksplorasi: 7 grafik EDA interaktif, termasuk analisis mendalam
    (Barang Paling Sering Disewa, Transaksi per Bulan menurut Event,
    Rata-rata Transaksi per Hari Minggu) dan filter event.
 
@@ -34,5 +34,5 @@ Folder: SCREENSHOT_APLIKASI
 
 Catatan:
 - Semua screenshot diambil dari aplikasi web yang berjalan di http://localhost:5173.
-- Angka pada aplikasi dibaca langsung dari Excel REVISI V2 saat runtime.
+- Angka pada aplikasi dibaca langsung dari Excel pada folder ANALISIS_DATA saat runtime.
 - Tidak ada menu Kalkulator; perhitungan ditampilkan sebagai panel di halaman Prediksi.

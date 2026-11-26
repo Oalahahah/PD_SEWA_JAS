@@ -287,7 +287,7 @@ export default function VisualisasiGrafik() {
         chapter="Visualisasi · Grafik Regresi"
         kicker="M1 sampai M4 · Direct Render"
         title="Visualisasi Grafik"
-        description="Grafik regresi dirender langsung dari data Excel REVISI V2 di aplikasi. Arahkan kursor untuk melihat nilai, geser brush untuk zoom, dan pilih seri yang ingin ditampilkan."
+        description="Grafik regresi dirender langsung dari data Excel hasil analisis pemodelan di aplikasi. Arahkan kursor untuk melihat nilai, geser brush untuk zoom, dan pilih seri yang ingin ditampilkan."
       />
 
       {error && (

@@ -1,6 +1,6 @@
 # PANDUAN MENJALANKAN APLIKASI & DOKUMENTASI BAB VI LAPORAN AKHIR
 
-> **REVISI V2:** aplikasi telah dialihkan dari Apriori menjadi **regresi linear (analisis tren & prediksi penyewaan jas)**. Berikut panduan versi terbaru (React + FastAPI).
+> **Metode Pemodelan:** aplikasi mengimplementasikan **regresi linear (analisis tren & prediksi penyewaan jas)**. Berikut panduan menjalankan aplikasi (React + FastAPI).
 
 ---
 
@@ -60,7 +60,7 @@ Gunakan **`Windows Key + Shift + S`** untuk mengambil tangkapan layar.
   * Keterangan: "Gambar VI.3 Grafik Eksplorasi Data yang Dapat Diklik".
 
 ### VI.2 Kesimpulan
-Naraskan kesimpulan dengan hasil revisi:
+Naraskan kesimpulan dengan hasil pemodelan:
 1. Model regresi memberi gambaran arah tren harian dan prediksi awal untuk satu hari ke depan.
 2. M1 lebih baik daripada rata-rata training dan hari sama minggu lalu pada RMSE validasi/testing.
 3. Hasil tetap dibaca hati-hati karena R² testing negatif dan data hanya 6 bulan; prediksi event Perayaan tidak andal.
@@ -88,4 +88,4 @@ Gunakan OBS Studio atau fitur bawaan Windows (**`Windows Key + Alt + R`**).
 
 ## 5. Sumber Data
 
-Seluruh angka berasal dari `REVISI V2/REGRESI/regresi_sewajas.xlsx`. Backend membaca file tersebut setiap kali aplikasi dimulai, sehingga perubahan pada buku kerja akan langsung tampil setelah backend di-restart.
+Seluruh angka berasal dari `ANALISIS_DATA/REGRESI/regresi_sewajas.xlsx`. Backend membaca file tersebut setiap kali aplikasi dimulai, sehingga perubahan pada buku kerja akan langsung tampil setelah backend di-restart.

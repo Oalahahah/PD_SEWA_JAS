@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 SISTEM ANALISIS REGRESI - SEWA JAS TANJUNGPINANG
-Versi REVISI V2: regresi linear sederhana (OLS) untuk tren dan prediksi.
+Versi Pemodelan: regresi linear sederhana (OLS) untuk tren dan prediksi.
 Catatan: launcher utama adalah React + FastAPI (start_app.bat). File ini
 disediakan sebagai alternatif Streamlit dengan sumber data yang sama.
 """
@@ -12,7 +12,9 @@ import streamlit as st
 
 # ================= Konfigurasi =================
 BASE = Path(__file__).resolve().parent
-REGRESI_DIR = BASE / "REVISI V2" / "REGRESI"
+REGRESI_DIR = BASE / "ANALISIS_DATA" / "REGRESI"
+if not REGRESI_DIR.exists():
+    REGRESI_DIR = BASE / "REVISI V2" / "REGRESI"
 XLSX = REGRESI_DIR / "regresi_sewajas.xlsx"
 
 st.set_page_config(
@@ -63,7 +65,7 @@ pred_total = prediksi[prediksi.iloc[:, 0] == "Semua Event"].iloc[0]
 
 st.title("📈 Analisis Regresi Penyewaan Jas")
 st.caption(
-    "Sewa Jas Tanjungpinang · REVISI V2 · Regresi linear sederhana (OLS) · "
+    "Sewa Jas Tanjungpinang · Analisis Data · Regresi linear sederhana (OLS) · "
     "1 April – 30 September 2026"
 )
 

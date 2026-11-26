@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Service pembaca hasil regresi dari REVISI V2/REGRESI/regresi_sewajas.xlsx.
+"""Service pembaca hasil regresi dari ANALISIS_DATA/REGRESI/regresi_sewajas.xlsx.
 
 Semua angka diambil langsung dari buku kerja hasil regresi agar aplikasi
 selalu konsisten dengan laporan dan skrip regresi asli.
@@ -440,7 +440,7 @@ class RegresiService:
     def get_event_harian(self):
         """Data harian per event untuk grafik M3 yang dirender langsung.
 
-        Diambil dari sheet LOG TRANSAKSI pada data bersih REVISI V2, dengan
+        Diambil dari sheet LOG TRANSAKSI pada data bersih ANALISIS_DATA, dengan
         logika yang sama seperti skrip regresi asli: tanggal tanpa transaksi
         tetap diisi 0, kategori kosong/"Tidak diketahui" tidak masuk seri event,
         dan garis regresi memakai koefisien dari sheet TREN PER EVENT.

@@ -7,7 +7,7 @@ BACKEND_DIR = Path(__file__).resolve().parent.parent.parent
 
 # ---------------------------------------------------------------------
 # Path data lama (Apriori) — dipertahankan hanya untuk kompatibilitas.
-# Aplikasi sekarang memakai hasil regresi pada folder REVISI V2.
+# Aplikasi sekarang memakai hasil regresi pada folder ANALISIS_DATA.
 # ---------------------------------------------------------------------
 POSSIBLE_BERSIH_PATHS = [
     BASE_DIR / "DATA BERSIH" / "DATA_BERSIH.xlsx",
@@ -22,25 +22,32 @@ POSSIBLE_HASIL_PATHS = [
 ]
 
 # ---------------------------------------------------------------------
-# Path data regresi (REVISI V2) — sumber utama aplikasi.
+# Path data regresi (ANALISIS_DATA) — sumber utama aplikasi.
 # ---------------------------------------------------------------------
-REVISI_DIR = BASE_DIR / "REVISI V2"
-REGRESI_DIR = REVISI_DIR / "REGRESI"
-DATA_BERSIH_REVISI_DIR = REVISI_DIR / "DATA BERSIH"
+ANALISIS_DATA_DIR = BASE_DIR / "ANALISIS_DATA"
+REGRESI_DIR = ANALISIS_DATA_DIR / "REGRESI"
+DATA_BERSIH_ANALISIS_DIR = ANALISIS_DATA_DIR / "DATA BERSIH"
+
+# Alias untuk kompatibilitas jika modul lain merujuk nama variabel lama
+REVISI_DIR = ANALISIS_DATA_DIR
+DATA_BERSIH_REVISI_DIR = DATA_BERSIH_ANALISIS_DIR
 
 POSSIBLE_REGRESI_PATHS = [
     REGRESI_DIR / "regresi_sewajas.xlsx",
+    BASE_DIR / "REVISI V2" / "REGRESI" / "regresi_sewajas.xlsx",
     BASE_DIR / "regresi_sewajas.xlsx",
 ]
 
 POSSIBLE_DATA_HARIAN_PATHS = [
     REGRESI_DIR / "perhitungan_prediksi_oktober_sewajas.xlsx",
+    BASE_DIR / "REVISI V2" / "REGRESI" / "perhitungan_prediksi_oktober_sewajas.xlsx",
     BASE_DIR / "perhitungan_prediksi_oktober_sewajas.xlsx",
 ]
 
 POSSIBLE_DATA_BERSIH_REVISI_PATHS = [
-    DATA_BERSIH_REVISI_DIR / "SiapMining_2401020164.xlsx",
-    DATA_BERSIH_REVISI_DIR / "DATA_BERSIH.xlsx",
+    DATA_BERSIH_ANALISIS_DIR / "SiapMining_2401020164.xlsx",
+    DATA_BERSIH_ANALISIS_DIR / "DATA_BERSIH.xlsx",
+    BASE_DIR / "REVISI V2" / "DATA BERSIH" / "SiapMining_2401020164.xlsx",
 ]
 
 

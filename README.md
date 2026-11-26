@@ -3,7 +3,7 @@
 
 Website analitik modern full-stack (*React + Vite + Tailwind CSS + FastAPI*) dengan bahasa desain ** Liquid Glass**. Dibangun untuk Tugas Akhir Proyek Penambangan Data (Semester Ganjil 2026–2027) dan implementasi nyata pada UMKM **Sewa Jas Tanjungpinang**.
 
-> **Versi 2 (REVISI V2):** aplikasi telah dialihkan dari *Temporal Association Rule Mining (Apriori)* menjadi **regresi linear sederhana (OLS)**. Semua angka diambil langsung dari `REVISI V2/REGRESI/regresi_sewajas.xlsx`, dan seluruh visual dirender langsung sebagai grafik interaktif dari data (bukan gambar statis).
+> **Metode Pemodelan:** aplikasi mengimplementasikan **regresi linear sederhana (OLS)** untuk analisis tren dan prediksi. Semua angka diambil langsung dari `ANALISIS_DATA/REGRESI/regresi_sewajas.xlsx`, dan seluruh visual dirender langsung sebagai grafik interaktif dari data (bukan gambar statis).
 
 ---
 
@@ -47,10 +47,10 @@ Website analitik modern full-stack (*React + Vite + Tailwind CSS + FastAPI*) den
 
 ## 3. Sumber Data
 
-* `REVISI V2/REGRESI/regresi_sewajas.xlsx` — hasil regresi final (8 sheet).
-* `REVISI V2/REGRESI/perhitungan_prediksi_oktober_sewajas.xlsx` — pendukung prediksi Oktober.
-* `REVISI V2/DATA BERSIH/SiapMining_2401020164.xlsx` — data bersih revisi.
-* `REVISI V2/REGRESI/M1_*.png` … `M4_*.png` — cadangan gambar hasil skrip; UI tidak lagi memakai file PNG ini.
+* `ANALISIS_DATA/REGRESI/regresi_sewajas.xlsx` — hasil regresi final (8 sheet).
+* `ANALISIS_DATA/REGRESI/perhitungan_prediksi_oktober_sewajas.xlsx` — pendukung prediksi Oktober.
+* `ANALISIS_DATA/DATA BERSIH/SiapMining_2401020164.xlsx` — data bersih siap olah.
+* `ANALISIS_DATA/REGRESI/M1_*.png` … `M4_*.png` — cadangan gambar hasil skrip; UI tidak lagi memakai file PNG ini.
 
 ---
 
