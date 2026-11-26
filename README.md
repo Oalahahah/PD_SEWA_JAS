@@ -1,13 +1,13 @@
 # Sewa Jas Tanjungpinang — Premium Liquid Glass Web Application
 ## Regresi Linear — Analisis Tren & Prediksi Jumlah Penyewaan
 
-Website analitik modern full-stack (*React + Vite + Tailwind CSS + FastAPI*) dengan bahasa desain **Apple Liquid Glass**. Dibangun untuk Tugas Akhir Proyek Penambangan Data (Semester Ganjil 2026–2027) dan implementasi nyata pada UMKM **Sewa Jas Tanjungpinang**.
+Website analitik modern full-stack (*React + Vite + Tailwind CSS + FastAPI*) dengan bahasa desain ** Liquid Glass**. Dibangun untuk Tugas Akhir Proyek Penambangan Data (Semester Ganjil 2026–2027) dan implementasi nyata pada UMKM **Sewa Jas Tanjungpinang**.
 
 > **Versi 2 (REVISI V2):** aplikasi telah dialihkan dari *Temporal Association Rule Mining (Apriori)* menjadi **regresi linear sederhana (OLS)**. Semua angka diambil langsung dari `REVISI V2/REGRESI/regresi_sewajas.xlsx`, dan seluruh visual dirender langsung sebagai grafik interaktif dari data (bukan gambar statis).
 
 ---
 
-## 1. Konsep Desain: Apple Liquid Glass Website
+## 1. Konsep Desain:  Liquid Glass Website
 
 * **Floating Horizontal Top Navigation:** panel navigasi kaca mengambang di bagian atas layar.
 * **Atmospheric Ambient Lighting:** gradien cahaya latar dinamis dalam palet *soft ice blue* dan *soft lavender*.
